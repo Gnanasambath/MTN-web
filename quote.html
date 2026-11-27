@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a Quote | MTN Techno Marketing</title>
+<meta name="description" content="Request a quote from MTN Techno Marketing for industrial cutting tools, machine tools and CNC/VMC tooling.">
+<meta property="og:title" content="Get a Quote | MTN Techno Marketing">
+<meta property="og:description" content="Tell us your requirement and our team will help you find the right product.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="stylesheet" href="css/style.css?v=20261028">
+<link rel="stylesheet" href="css/futuristic.css?v=20261030">
+<meta name="theme-color" content="#080C14">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="MTN Techno Marketing logo" class="brand-logo-img">
+      <span class="brand-text">
+        <span class="b1">MTN Techno Marketing</span>
+        <span class="b2">Industrial Tooling Solutions</span>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <div class="nav-item has-dropdown" data-dropdown>
+        <div class="nav-item-row">
+          <a href="products.html">Products</a>
+          <button type="button" class="dropdown-toggle" aria-expanded="false" aria-label="Show product categories">&#9662;</button>
+        </div>
+        <div class="dropdown-panel">
+          <a href="products.html#drills">Drills</a>
+          <a href="products.html#machine-tools">Machine Tools</a>
+          <a href="products.html#cutting-wheels">Cutting Wheels &amp; Discs</a>
+          <a href="products.html#saws-blades">Bandsaws &amp; Blades</a>
+          <a href="products.html#cnc-vmc-tools">CNC &amp; VMC cutting Tools</a>
+        </div>
+      </div>
+      <a href="brands.html">Brands</a>
+      <a href="cnc-vmc.html">CNC &amp; VMC</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="quote.html" class="nav-cta btn btn-primary btn-sm">Get a Quote</a>
+    </nav>
+    <div class="header-actions">
+      <a href="quote.html" class="btn btn-primary btn-sm">Get a Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<div class="breadcrumbs">
+  <div class="container"><a href="index.html">Home</a><span class="sep">/</span><span>Get a Quote</span></div>
+</div>
+
+<section class="page-hero section-tight">
+  <div class="container">
+    <p class="eyebrow on-dark">Product Enquiry</p>
+    <h1>Looking for the Right Cutting Tool?</h1>
+    <p>Tell us your requirement and our team can help you find the right product for your application.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container" style="max-width:820px;">
+    <div class="form-card">
+      <form data-validate novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="qName">Name <span class="req">*</span></label>
+            <input type="text" id="qName" name="name" required>
+            <div class="field-error">Please enter your name.</div>
+          </div>
+          <div class="field">
+            <label for="qCompany">Company Name</label>
+            <input type="text" id="qCompany" name="company">
+          </div>
+          <div class="field">
+            <label for="qPhone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="qPhone" name="phone" required>
+            <div class="field-error">Please enter a valid phone number.</div>
+          </div>
+          <div class="field">
+            <label for="qEmail">Email <span class="req">*</span></label>
+            <input type="email" id="qEmail" name="email" required>
+            <div class="field-error">Please enter a valid email address.</div>
+          </div>
+          <div class="field">
+            <label for="qCategory">Product Category <span class="req">*</span></label>
+            <select id="qCategory" name="category" required>
+              <option value="">Select a category</option>
+              <option value="drills">Drills</option>
+              <option value="machine-tools">Machine Tools</option>
+              <option value="cutting-wheels">Cutting Wheels &amp; Discs</option>
+              <option value="saws-blades">Bandsaws &amp; Blades</option>
+              <option value="cnc-vmc-tools">CNC &amp; VMC cutting Tools</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+            <div class="field-error">Please select a product category.</div>
+          </div>
+          <div class="field">
+            <label for="qQuantity">Quantity</label>
+            <input type="text" id="qQuantity" name="quantity" placeholder="e.g. 50 pcs">
+          </div>
+          <div class="field full">
+            <label for="qRequirement">Requirement <span class="req">*</span></label>
+            <input type="text" id="qRequirement" name="requirement" placeholder="e.g. Carbide Tipped Drills, 10mm" required>
+            <div class="field-error">Please describe your requirement.</div>
+          </div>
+          <div class="field full">
+            <label for="qMessage">Message</label>
+            <textarea id="qMessage" name="message" placeholder="Any additional details about your requirement"></textarea>
+          </div>
+          <div class="field full">
+            <label>Upload Requirement / Drawing / Document</label>
+            <label class="file-drop" for="qFile">
+              <input type="file" id="qFile" name="attachment" style="display:none;">
+              &#128206; Click to upload a file, or drag and drop &mdash; PDF, JPG, PNG (optional)
+            </label>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Request a Quote</button>
+      </form>
+      <div class="form-success">
+        <div class="icon">&#10003;</div>
+        <h3 style="color:#fff;">Enquiry Received</h3>
+        <p style="color:var(--steel-400);margin:0;">Thank you for your enquiry. Our team will review your requirement and get back to you shortly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-grey section-tight">
+  <div class="container text-center">
+    <p class="eyebrow" style="justify-content:center;">Prefer to Talk?</p>
+    <h2>Call or WhatsApp Us Directly</h2>
+    <div class="hero-cta-row" style="justify-content:center;">
+      <a href="tel:+919786668872" class="btn btn-outline-dark">Call +91 97866 68872</a>
+      <a href="https://wa.me/919786668872" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<div class="hazard-divider"></div>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="brand">
+        <img src="images/logo.png" alt="MTN Techno Marketing logo" class="brand-logo-img">
+        <span class="brand-text"><span class="b1" style="color:#fff;">MTN Techno Marketing</span></span>
+      </div>
+      <p>Industrial cutting tools, machine tools and CNC/VMC tooling solutions supplied from Puducherry.</p>
+      <div class="footer-social">
+        <a href="mailto:mtntechnomarketting@gmail.com" aria-label="Email">&#9993;</a>
+        <a href="tel:+919786668872" aria-label="Call">&#9742;</a>
+        <a href="https://wa.me/919786668872" aria-label="WhatsApp" target="_blank" rel="noopener">&#128172;</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="brands.html">Brands</a></li>
+        <li><a href="cnc-vmc.html">CNC &amp; VMC</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Product Categories</h4>
+      <ul>
+        <li><a href="products.html#drills">Drills</a></li>
+        <li><a href="products.html#machine-tools">Machine Tools</a></li>
+        <li><a href="products.html#cutting-wheels">Cutting Wheels &amp; Discs</a></li>
+        <li><a href="products.html#saws-blades">Bandsaws &amp; Blades</a></li>
+        <li><a href="products.html#cnc-vmc-tools">CNC &amp; VMC cutting Tools</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>No. 5, Gangaiamman Koil Street, ECR Link Road, Krishna Nagar Main Road, Lawspet, Puducherry &ndash; 605 008</li>
+        <li><a href="tel:+919786668872">+91 97866 68872</a></li>
+        <li><a href="tel:+918056488870">+91 80564 88870</a></li>
+        <li><a href="tel:+916379279917">+91 63792 79917</a></li>
+        <li><a href="mailto:mtntechnomarketting@gmail.com">mtntechnomarketting@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="year">2026</span> MTN Techno Marketing. All Rights Reserved.</span>
+    <span>Designed for industrial reliability.</span>
+  </div>
+</footer>
+
+
+<div class="exit-modal-overlay" id="exitModalOverlay">
+  <div class="exit-modal-box">
+    <button type="button" class="modal-close" aria-label="Close">&times;</button>
+    <p class="eyebrow">Product Enquiry</p>
+    <h3>Need the Right Cutting Tool?</h3>
+    <p class="exit-modal-sub">Tell us what you're looking for and our team will help you find the right solution.</p>
+    <form data-validate novalidate>
+      <div class="field">
+        <label>Name <span class="req">*</span></label>
+        <input type="text" name="name" required placeholder="Your name">
+        <div class="field-error">Please enter your name.</div>
+      </div>
+      <div class="field">
+        <label>Phone Number <span class="req">*</span></label>
+        <input type="tel" name="phone" required placeholder="Phone number">
+        <div class="field-error">Please enter a valid phone number.</div>
+      </div>
+      <div class="field">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="you@example.com">
+        <div class="field-error">Please enter a valid email address.</div>
+      </div>
+      <div class="field">
+        <label>Looking For</label>
+        <select name="looking_for">
+          <option value="">Select a category</option>
+          <option value="drills">Drills</option>
+          <option value="machine-tools">Machine Tools</option>
+          <option value="cutting-wheels">Cutting Wheels &amp; Discs</option>
+          <option value="saws-blades">Bandsaws &amp; Blades</option>
+          <option value="cnc-vmc-tools">CNC &amp; VMC cutting Tools</option>
+          <option value="other">Other / Not sure</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Submit</button>
+    </form>
+    <div class="form-success">
+      <h3>Thank You</h3>
+      <p>We've received your enquiry. Our team will get back to you shortly.</p>
+    </div>
+    <button type="button" class="exit-modal-dismiss-link" id="exitModalNeverShow">Never show this again</button>
+  </div>
+</div>
+
+<div class="wa-widget" id="waWidget">
+  <div class="wa-bubble" id="waBubble">
+    <button type="button" class="wa-bubble-close" id="waBubbleClose" aria-label="Close">&times;</button>
+    <p class="wa-bubble-title">MTN Techno Marketing</p>
+    <p class="wa-bubble-text">Hello &#128075; Need help finding the right tool? Chat with us on WhatsApp.</p>
+    <a href="https://wa.me/919786668872" target="_blank" rel="noopener" class="wa-bubble-cta">Start Chat</a>
+  </div>
+  <a href="https://wa.me/919786668872" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">&#128172;</a>
+</div>
+
+<script src="js/main.js?v=20261028"></script>
+<script src="js/futuristic.js?v=20261030" defer></script>
+</body>
+</html>
