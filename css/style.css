@@ -24,9 +24,9 @@
   --gold-tint:#FFF4D6;
 
   /* --- Type --- */
-  --font-display:'Oswald', 'Arial Narrow', sans-serif;
-  --font-body:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono:'JetBrains Mono', 'Courier New', monospace;
+  --font-display:'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body:'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:'IBM Plex Mono', 'Courier New', monospace;
 
   /* --- Layout --- */
   --container:1240px;

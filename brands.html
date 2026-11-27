@@ -9,11 +9,12 @@
 <meta property="og:description" content="Authorized dealer for BPT Birla Precision, and supplier of tooling from reputed brands.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon-32.png">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="css/style.css?v=20261028">
-<link rel="stylesheet" href="css/futuristic.css?v=20261030">
+<link rel="stylesheet" href="css/style.css?v=20261128">
+<link rel="stylesheet" href="css/futuristic.css?v=20261128">
 <meta name="theme-color" content="#080C14">
 </head>
 <body>
@@ -228,25 +229,27 @@
     <p class="eyebrow">Product Enquiry</p>
     <h3>Need the Right Cutting Tool?</h3>
     <p class="exit-modal-sub">Tell us what you're looking for and our team will help you find the right solution.</p>
-    <form data-validate novalidate>
+    <form name="quick-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-validate novalidate>
+      <input type="hidden" name="form-name" value="quick-enquiry">
+      <p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
       <div class="field">
-        <label>Name <span class="req">*</span></label>
-        <input type="text" name="name" required placeholder="Your name">
+        <label for="qeName-brands">Name <span class="req">*</span></label>
+        <input type="text" id="qeName-brands" name="name" required placeholder="Your name">
         <div class="field-error">Please enter your name.</div>
       </div>
       <div class="field">
-        <label>Phone Number <span class="req">*</span></label>
-        <input type="tel" name="phone" required placeholder="Phone number">
+        <label for="qePhone-brands">Phone Number <span class="req">*</span></label>
+        <input type="tel" id="qePhone-brands" name="phone" required placeholder="Phone number">
         <div class="field-error">Please enter a valid phone number.</div>
       </div>
       <div class="field">
-        <label>Email</label>
-        <input type="email" name="email" placeholder="you@example.com">
+        <label for="qeEmail-brands">Email</label>
+        <input type="email" id="qeEmail-brands" name="email" placeholder="you@example.com">
         <div class="field-error">Please enter a valid email address.</div>
       </div>
       <div class="field">
-        <label>Looking For</label>
-        <select name="looking_for">
+        <label for="qeCat-brands">Looking For</label>
+        <select id="qeCat-brands" name="looking_for">
           <option value="">Select a category</option>
           <option value="drills">Drills</option>
           <option value="machine-tools">Machine Tools</option>
@@ -276,7 +279,7 @@
   <a href="https://wa.me/919786668872" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">&#128172;</a>
 </div>
 
-<script src="js/main.js?v=20261028"></script>
+<script src="js/main.js?v=20261128"></script>
 <script src="js/futuristic.js?v=20261030" defer></script>
 </body>
 </html>

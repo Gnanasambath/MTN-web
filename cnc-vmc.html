@@ -9,11 +9,12 @@
 <meta property="og:description" content="Precision tooling solutions for CNC and VMC machining applications.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon-32.png">
 <link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="css/style.css?v=20261028">
-<link rel="stylesheet" href="css/futuristic.css?v=20261030">
+<link rel="stylesheet" href="css/style.css?v=20261128">
+<link rel="stylesheet" href="css/futuristic.css?v=20261128">
 <meta name="theme-color" content="#080C14">
 </head>
 <body>
@@ -72,7 +73,7 @@
   <div class="container split">
     <div class="split-media bracket-frame">
       <span class="bk-tr"></span><span class="bk-bl"></span>
-      <img src="cnc & vmc/1.jpg" srcset="opt/cnc-vmc-1-768b-640.webp 640w" sizes="(max-width:700px) 100vw, 50vw" loading="lazy" decoding="async" alt="CNC and VMC tooling illustration">
+      <img src="cnc & vmc/1.jpg" loading="lazy" decoding="async" alt="CNC and VMC tooling illustration">
     </div>
     <div>
       <p class="eyebrow">Tooling for Machining Centres</p>
@@ -100,7 +101,7 @@
     </div>
     <div class="cat-grid cat-grid-2">
       <div class="cat-card">
-        <div class="cat-card-media"><img src="cnc & vmc/2.jpg" srcset="opt/cnc-vmc-2-520b-640.webp 640w, opt/cnc-vmc-2-520b-1280.webp 1280w" sizes="(max-width:700px) 100vw, 26vw" loading="lazy" decoding="async" alt="CNC cutting tools illustration"></div>
+        <div class="cat-card-media"><img src="cnc & vmc/2.jpg" loading="lazy" decoding="async" alt="CNC cutting tools illustration"></div>
         <div class="cat-card-body">
           <h3>CNC Cutting Tools and Holders</h3>
           <ul><li>For CNC turning &amp; machining centres</li><li>Sourced from reputed brands</li></ul>
@@ -108,7 +109,7 @@
         </div>
       </div>
       <div class="cat-card">
-        <div class="cat-card-media"><img src="cnc & vmc/3.jpg" srcset="opt/cnc-vmc-3-5aef-640.webp 640w, opt/cnc-vmc-3-5aef-1280.webp 1280w" sizes="(max-width:700px) 100vw, 26vw" loading="lazy" decoding="async" alt="VMC cutting tools illustration"></div>
+        <div class="cat-card-media"><img src="cnc & vmc/3.jpg" loading="lazy" decoding="async" alt="VMC cutting tools illustration"></div>
         <div class="cat-card-body">
           <h3>VMC Cutting Tools and Adaptors</h3>
           <ul><li>For vertical machining centres</li><li>Wide range of tooling profiles</li></ul>
@@ -190,25 +191,27 @@
     <p class="eyebrow">Product Enquiry</p>
     <h3>Need the Right Cutting Tool?</h3>
     <p class="exit-modal-sub">Tell us what you're looking for and our team will help you find the right solution.</p>
-    <form data-validate novalidate>
+    <form name="quick-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-validate novalidate>
+      <input type="hidden" name="form-name" value="quick-enquiry">
+      <p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
       <div class="field">
-        <label>Name <span class="req">*</span></label>
-        <input type="text" name="name" required placeholder="Your name">
+        <label for="qeName-cnc-vmc">Name <span class="req">*</span></label>
+        <input type="text" id="qeName-cnc-vmc" name="name" required placeholder="Your name">
         <div class="field-error">Please enter your name.</div>
       </div>
       <div class="field">
-        <label>Phone Number <span class="req">*</span></label>
-        <input type="tel" name="phone" required placeholder="Phone number">
+        <label for="qePhone-cnc-vmc">Phone Number <span class="req">*</span></label>
+        <input type="tel" id="qePhone-cnc-vmc" name="phone" required placeholder="Phone number">
         <div class="field-error">Please enter a valid phone number.</div>
       </div>
       <div class="field">
-        <label>Email</label>
-        <input type="email" name="email" placeholder="you@example.com">
+        <label for="qeEmail-cnc-vmc">Email</label>
+        <input type="email" id="qeEmail-cnc-vmc" name="email" placeholder="you@example.com">
         <div class="field-error">Please enter a valid email address.</div>
       </div>
       <div class="field">
-        <label>Looking For</label>
-        <select name="looking_for">
+        <label for="qeCat-cnc-vmc">Looking For</label>
+        <select id="qeCat-cnc-vmc" name="looking_for">
           <option value="">Select a category</option>
           <option value="drills">Drills</option>
           <option value="machine-tools">Machine Tools</option>
@@ -238,7 +241,7 @@
   <a href="https://wa.me/919786668872" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">&#128172;</a>
 </div>
 
-<script src="js/main.js?v=20261028"></script>
+<script src="js/main.js?v=20261128"></script>
 <script src="js/futuristic.js?v=20261030" defer></script>
 </body>
 </html>

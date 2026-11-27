@@ -161,7 +161,15 @@ document.addEventListener('DOMContentLoaded', function () {
     if (href === path) a.classList.add('active');
   });
 
-  /* ---------- Generic form validation ---------- */
+  /* ---------- Optional Google Sheets / Excel Webhook URL ----------
+     Paste your Google Apps Script Web App URL (see google-apps-script-excel.gs)
+     below to automatically append every Contact / Enquiry submission as a row
+     in a spreadsheet (which can be opened/downloaded as Excel .xlsx).
+     Leave empty ('') to use Netlify Forms alone (exportable as CSV/Excel
+     directly from the Netlify Dashboard -> Forms). ---------- */
+  var SPREADSHEET_WEBHOOK_URL = '';
+
+  /* ---------- Generic form validation & Netlify + Spreadsheet submission ---------- */
   document.querySelectorAll('form[data-validate]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -183,10 +191,71 @@ document.addEventListener('DOMContentLoaded', function () {
         if (firstInvalid) firstInvalid.focus();
         return;
       }
-      form.style.display = 'none';
-      var success = form.parentElement.querySelector('.form-success');
-      if (success) success.classList.add('show');
-      form.reset();
+
+      var submitBtn = form.querySelector('button[type="submit"]');
+      var originalBtnText = submitBtn ? submitBtn.textContent : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+      }
+
+      var formData = new FormData(form);
+      if (!formData.get('form-name') && form.getAttribute('name')) {
+        formData.set('form-name', form.getAttribute('name'));
+      }
+
+      var payloadObj = {
+        submitted_at: new Date().toISOString(),
+        form_name: formData.get('form-name') || 'enquiry',
+        page_url: window.location.href
+      };
+      formData.forEach(function (value, key) {
+        if (key !== 'bot-field' && key !== 'form-name') {
+          payloadObj[key] = value;
+        }
+      });
+
+      /* Save a local browser backup */
+      try {
+        var existing = JSON.parse(localStorage.getItem('mtn_enquiries_backup') || '[]');
+        existing.push(payloadObj);
+        localStorage.setItem('mtn_enquiries_backup', JSON.stringify(existing));
+      } catch (err) {}
+
+      var requests = [];
+      /* 1. Submit to Netlify Forms */
+      if (form.hasAttribute('data-netlify')) {
+        requests.push(
+          fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams(formData).toString()
+          }).catch(function () {})
+        );
+      }
+
+      /* 2. Optional: Submit to Google Sheets / Excel Webhook */
+      if (SPREADSHEET_WEBHOOK_URL) {
+        requests.push(
+          fetch(SPREADSHEET_WEBHOOK_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payloadObj)
+          }).catch(function () {})
+        );
+      }
+
+      Promise.all(requests).finally(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+        form.style.display = 'none';
+        var success = form.parentElement.querySelector('.form-success');
+        if (success) success.classList.add('show');
+        form.reset();
+      });
     });
 
     form.querySelectorAll('input,select,textarea').forEach(function (input) {
